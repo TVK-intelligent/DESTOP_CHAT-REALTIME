@@ -1,6 +1,5 @@
-# 💬 WenChat - Ứng dụng Chat thời gian thực (Real-time Desktop Chat App)
-> **Đồ án Nhóm 10 - Đề tài 8 (Lớp 22CN1)**
-> Ứng dụng chat đa nền tảng Client-Server hỗ trợ gửi tin nhắn, gửi file, gọi thoại và tương tác biểu cảm thời gian thực.
+# 💬 WenChat - Giải pháp Chat Doanh nghiệp thời gian thực (Enterprise Real-time Desktop Chat Solution)
+> Ứng dụng chat bảo mật, đa nền tảng dạng Client-Server hỗ trợ trao đổi thông tin nội bộ, gửi file dung lượng cao, cuộc gọi thoại và tương tác thời gian thực.
 
 ---
 

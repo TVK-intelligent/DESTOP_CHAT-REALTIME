@@ -49,9 +49,9 @@ import com.example.demo.client.model.RecallResponse;
 import com.example.demo.client.model.TypingIndicator;
 
 /**
- * 🚀 WebChat Group 10 Desktop Client - JavaFX Application
+ * 🚀 WenChat Professional Desktop Client - JavaFX Application
  *
- * Đây là ứng dụng desktop cho WebChat Group 10 sử dụng JavaFX.
+ * Đây là ứng dụng desktop cho WenChat Enterprise sử dụng JavaFX.
  *
  * Cách chạy:
  * 1. Build dự án: mvn clean package
@@ -94,7 +94,7 @@ public class ChatClientFXApp extends Application {
     @Override
     public void start(Stage primaryStage) {
         try {
-            log.info("🚀 Starting WebChat Group 10 Desktop Client...");
+            log.info("🚀 Starting WenChat Professional Desktop Client...");
 
             // Create UI
             contentArea = new ContentArea();
@@ -140,7 +140,7 @@ public class ChatClientFXApp extends Application {
                 scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
             }
 
-            primaryStage.setTitle("WebChat Group 10");
+            primaryStage.setTitle("WenChat");
             primaryStage.setScene(scene);
             primaryStage.show();
 
@@ -632,7 +632,7 @@ public class ChatClientFXApp extends Application {
 
     private void showLoginDialog() {
         Dialog<ButtonType> dialog = new Dialog<>();
-        dialog.setTitle("Đăng nhập - WebChat Group 10");
+        dialog.setTitle("Đăng nhập - WenChat");
         dialog.setHeaderText("Chào mừng đến với WebChat!");
         dialog.getDialogPane().setStyle("-fx-background-color: white;");
 
@@ -1079,15 +1079,15 @@ public class ChatClientFXApp extends Application {
 
     private void showAboutDialog() {
         Alert alert = new Alert(Alert.AlertType.INFORMATION);
-        alert.setTitle("ℹ️ Giới thiệu - WebChat Group 10");
-        alert.setHeaderText("💬 WebChat Group 10 Desktop Client");
+        alert.setTitle("ℹ️ Giới thiệu - WenChat");
+        alert.setHeaderText("💬 WenChat Desktop Client");
         alert.setContentText("Ứng dụng chat desktop hiện đại sử dụng JavaFX\n\n" +
                 "✨ Tính năng:\n" +
                 "• Chat thời gian thực qua WebSocket\n" +
                 "• Quản lý phòng chat\n" +
                 "• Hệ thống bạn bè\n" +
                 "• Giao diện đẹp với JavaFX\n\n" +
-                "👥 Phát triển bởi: Group 10\n" +
+                "👥 Phát triển bởi: WenChat Development Team\n" +
                 "📅 Phiên bản: 1.0\n" +
                 "🛠️ Công nghệ: Java 21, Spring Boot, JavaFX");
         alert.getDialogPane().setStyle(
